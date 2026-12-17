@@ -23602,5 +23602,28 @@
     "media_id": "pixabay:178030",
     "pexels_id": null,
     "pixabay_id": 178030
+  },
+  {
+    "title": "Мама Липа на перерыве 😌",
+    "url": "https://puppyangel911.ru/foto-dnya-17122026-mama-lipa-na-pereryve/",
+    "published_at": "2026-12-16T23:48:32+00:00",
+    "source": "Щенячий Ангел — Фото дня",
+    "event_fingerprint": {
+      "categories": [
+        "pet_news"
+      ],
+      "tokens": [
+        "2026",
+        "история",
+        "липа",
+        "липы",
+        "мама",
+        "перерыве"
+      ],
+      "participants": [],
+      "event_at": null,
+      "event_date": null,
+      "locations": []
+    }
   }
 ]
